@@ -1,3 +1,5 @@
+# This repository is being archived since there is not enought capacity to maintain it and it has been donated as scheduler-plugin [(kubernetes-sigs/scheduler-plugins#800).](https://github.com/kubernetes-sigs/scheduler-plugins/issues/800)
+
 # PEAKS Power Efficiency Aware Kubernetes Scheduler
 
 
